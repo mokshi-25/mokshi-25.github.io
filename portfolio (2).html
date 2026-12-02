@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kovuru Mokshitha | Software Engineer</title>
+<meta name="description" content="Portfolio of Kovuru Mokshitha, full-stack developer - React, Spring Boot, MySQL, ML" />
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Inter,system-ui,sans-serif}
+body{background:#0a0a12;color:#fff;line-height:1.6}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;position:fixed;top:0;width:100%;background:rgba(10,10,18,.88);backdrop-filter:blur(12px);z-index:100;border-bottom:1px solid rgba(255,255,255,.08)}
+.logo{font-weight:800;font-size:1.3rem;background:linear-gradient(90deg,#7c3aed,#06b6d4);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.nav-links{display:flex;gap:22px}
+.nav-links a{color:#cbd5e1;text-decoration:none;font-size:.93rem}
+.nav-links a:hover{color:#fff}
+.btn{background:linear-gradient(90deg,#7c3aed,#06b6d4);color:#fff;padding:11px 24px;border-radius:999px;text-decoration:none;font-weight:600;display:inline-block;border:none;cursor:pointer}
+.hero{min-height:100vh;display:flex;align-items:center;padding:120px 6% 60px;gap:36px;flex-wrap:wrap;background:radial-gradient(600px 400px at 20% 20%,rgba(124,58,237,.25),transparent),radial-gradient(600px 400px at 80% 80%,rgba(6,182,212,.2),transparent)}
+.hero-text{flex:1.2;min-width:290px}
+.hero-text small{color:#06b6d4;letter-spacing:2px;text-transform:uppercase;font-weight:700}
+.hero-text h1{font-size:clamp(2.6rem,6vw,4.2rem);line-height:1.05;margin:12px 0}
+.hero-text h1 span{background:linear-gradient(90deg,#7c3aed,#06b6d4);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero-text p{color:#94a3b8;max-width:560px;margin:16px 0 26px;font-size:1.05rem}
+.hero-card{flex:.8;min-width:280px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:30px;text-align:center}
+.avatar{width:110px;height:110px;border-radius:50%;background:linear-gradient(135deg,#7c3aed,#06b6d4);display:flex;align-items:center;justify-content:center;font-size:2.8rem;font-weight:800;margin:0 auto 14px}
+section{padding:75px 6%;max-width:1100px;margin:auto}
+h2{font-size:2rem;margin-bottom:8px}
+.sub{color:#64748b;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:24px;transition:.3s}
+.card:hover{transform:translateY(-5px);border-color:#7c3aed}
+.card h3{margin-bottom:6px;font-size:1.25rem}
+.card p{color:#aab4c8;font-size:.95rem}
+.stack{color:#22d3ee;font-size:.85rem;font-weight:600;margin:6px 0 10px}
+.tag{display:inline-block;background:rgba(124,58,237,.22);color:#c4b5fd;padding:4px 12px;border-radius:999px;font-size:.8rem;margin:4px 4px 0 0}
+.link{color:#22d3ee;text-decoration:none;font-weight:600;margin-right:14px;font-size:.92rem}
+.tl{border-left:2px solid #7c3aed;padding-left:22px;display:flex;flex-direction:column;gap:18px}
+.t-item{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:20px}
+.when{color:#22d3ee;font-size:.85rem;font-weight:700}
+.contact-box{background:linear-gradient(135deg,#7c3aed,#4f46e5 50%,#06b6d4);border-radius:20px;padding:36px;text-align:center}
+.contact-box a.big{color:#fff;font-weight:800;font-size:clamp(1rem,3vw,1.5rem);word-break:break-all}
+.soc{margin-top:16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.soc a{background:rgba(255,255,255,.2);color:#fff;padding:9px 20px;border-radius:999px;text-decoration:none;border:1px solid rgba(255,255,255,.4);font-size:.9rem}
+input,textarea{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:13px;border-radius:10px;color:#fff;width:100%}
+form{max-width:520px;margin:20px auto 0;display:flex;flex-direction:column;gap:12px}
+footer{text-align:center;padding:28px;color:#64748b;border-top:1px solid rgba(255,255,255,.08)}
+@media(max-width:700px){.nav-links{display:none}}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">mokshitha.dev</div>
+<div class="nav-links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+<a class="btn" href="#contact">Hire Me</a>
+</nav>
+
+<div class="hero">
+<div class="hero-text">
+<small>👋 Hello, I'm</small>
+<h1><span>Kovuru Mokshitha</span><br>Full-Stack Developer</h1>
+<p>Building web apps with <b style="color:#fff">React & Spring Boot</b>, and adding machine learning where it helps. Final-year B.Tech CSE at SVR Engineering College, Nandyal (2027).</p>
+<a class="btn" href="#projects">View My Work</a>
+<a href="https://github.com/mokshi-25" target="_blank" style="margin-left:14px;color:#fff;text-decoration:none">GitHub →</a>
+</div>
+<div class="hero-card">
+<div class="avatar">M</div>
+<h2>Kovuru Mokshitha</h2>
+<p style="color:#94a3b8">📍 Nandyal, AP, India | 💼 Open to Work</p>
+<p style="color:#94a3b8;font-size:.9rem;margin-top:6px">CGPA 7.98 / 10 • CSE 2023-2027</p>
+<div style="margin-top:12px"><span class="tag">React</span><span class="tag">Spring Boot</span><span class="tag">MySQL</span><span class="tag">Python ML</span><span class="tag">JWT</span></div>
+</div>
+</div>
+
+<section id="about">
+<h2>About Me</h2>
+<p class="sub">A little bit about who I am</p>
+<div class="card"><p>👋 Hi! I'm <b>Mokshitha</b>. I'm a final-year B.Tech student in Computer Science at SVR Engineering College, Nandyal.<br><br>I build full-stack apps with React.js, Java, Spring Boot and MySQL — including REST APIs and JWT auth. I also work with Python for ML and AI tools.<br><br>🎯 Looking for entry-level <b>Software Engineer / Associate</b> roles where I can build reliable software and learn from a strong team.</p></div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<p class="sub">Deployed for real users</p>
+<div class="grid">
+<div class="card"><h3>🤖 Code Review Bot</h3><div class="stack">JavaScript, HTML, CSS, Claude API</div><p>AI reviewer scoring readability, performance, security & maintainability. Drag-drop upload, auto language detection, demo mode, BYO API key (stays in browser).</p><br><a class="link" href="https://mokshi-25.github.io/code-review-bot" target="_blank">Live Demo →</a><a class="link" href="https://github.com/mokshi-25/code-review-bot" target="_blank">Code →</a></div>
+<div class="card"><h3>🌾 Pest Early Warning System</h3><div class="stack">Python, TensorFlow, Streamlit</div><p>Leaf photo pest detection + 7-day weather forecast = pest risk alerts. Species select + manual confidence. Live on Streamlit Cloud Python 3.11.</p><br><a class="link" href="https://pest-early-warning.streamlit.app" target="_blank">Live Demo →</a><a class="link" href="https://github.com/mokshi-25/pest-early-warning" target="_blank">Code →</a></div>
+<div class="card"><h3>🌦️ Real-Time Weather Dashboard</h3><div class="stack">React, OpenWeather API, Chart.js, Tailwind</div><p>Live city search + geolocation, 7-day temp & humidity charts, responsive Tailwind UI on Netlify.</p><br><a class="link" href="https://github.com/mokshi-25/weather-dashboard" target="_blank">Source Code →</a></div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<p class="sub">Technologies I work with</p>
+<div class="grid">
+<div class="card"><h3>💻 Languages</h3><span class="tag">Java</span><span class="tag">Python</span><span class="tag">C</span><span class="tag">SQL</span><span class="tag">JavaScript</span></div>
+<div class="card"><h3>🎨 Web</h3><span class="tag">React.js</span><span class="tag">Spring Boot</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Tailwind</span><span class="tag">REST APIs</span><span class="tag">JWT</span></div>
+<div class="card"><h3>🤖 AI & Data</h3><span class="tag">ML</span><span class="tag">TensorFlow</span><span class="tag">TF-IDF</span><span class="tag">Streamlit</span><span class="tag">Chart.js</span><span class="tag">Claude API</span></div>
+<div class="card"><h3>🛠️ Tools & CS</h3><span class="tag">MySQL</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Vercel</span><span class="tag">Netlify</span><span class="tag">DSA</span></div>
+</div>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<p class="sub">Where I've learned</p>
+<div class="tl">
+<div class="t-item"><h3>AI Intern — Averixis Solutions Pvt. Ltd.</h3><div class="when">Apr 2026 – Jun 2026 • In-person</div><p style="color:#aab4c8">Built & trained ML models in Python — preprocessing, training & evaluation on real AI tasks.</p></div>
+<div class="t-item"><h3>Data Analytics Simulation — Deloitte (Forage)</h3><div class="when">Apr 2026</div><p style="color:#aab4c8">Data analysis & forensic technology on realistic business scenarios.</p></div>
+<div class="t-item"><h3>Data Science Virtual Intern — Oasis Infosys</h3><div class="when">Virtual Internship</div><p style="color:#aab4c8">3 tasks: preprocessing, EDA & model building.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Education & Certifications</h2>
+<p class="sub">Always learning</p>
+<div class="grid">
+<div class="card"><h3>🎓 B.Tech CSE</h3><p>SVR Engineering College, Nandyal, AP<br>2023 – 2027 (expected)<br><b>CGPA: 7.98 / 10</b></p></div>
+<div class="card"><h3>📜 Certifications</h3><p>• AI & Data Scientist — OneRoadmap (May 2026)<br>• Full Stack Developer — OneRoadmap (May 2026)<br>• Advanced Prompt Eng — upGrad (Jan 2026)<br>• Java Problem Solving — CodeChef<br>• Hackathon — VINTRA HACKARE</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Me</h2>
+<p class="sub">Let's work together!</p>
+<div class="contact-box">
+<p style="opacity:.9">Open to Software Engineer & Associate roles</p>
+<a class="big" href="mailto:mokshireddy896@gmail.com">mokshireddy896@gmail.com</a><br>
+<a href="mailto:mokshikovvuru@gmail.com" style="color:#fff">mokshikovvuru@gmail.com</a><br>
+<a href="tel:+918978847301" style="color:#fff;text-decoration:none">+91 89788 47301</a>
+<div class="soc">
+<a href="https://www.linkedin.com/in/mokshitha-kovvuru-727b642b4" target="_blank">LinkedIn</a>
+<a href="https://github.com/mokshi-25" target="_blank">GitHub</a>
+<a href="https://leetcode.com/u/MOKSHITHA2511/" target="_blank">LeetCode</a>
+</div>
+<form onsubmit="alert('Thanks! I will reply soon — Mokshitha');return false">
+<input placeholder="Your Name" required />
+<input placeholder="Your Email" type="email" required />
+<textarea placeholder="Your Message" rows="4" required></textarea>
+<button class="btn" style="background:#fff;color:#6d28d9" type="submit">Send Message</button>
+</form>
+</div>
+</section>
+
+<footer>Made with ❤️ only for Kovuru Mokshitha • Nandyal, India • © 2026</footer>
+<script>window.__CF$cv$params={r:'a5a3ab8f69f0557b',t:'MTc5NDYzNDcwOA==',u:'01a1d88a684f757dad538b174d17b0ea',ut:'fLVpKgFKiocu_6aIpwAnEqlaOfO0HYE3tJYAYFCLozM-1794634708-1.2.1.1-kB6dEyfEgfN1z3FVnRF1Kpr6vCX2iqyIbujCZDBTqFQRhevJ52Yc0UPFC3DyFH_3n_esG94HVPH6hfvLIUJeyDrLN4iIRKyb..oOZjGLoro',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a5a3ab8f69f0557b',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>
